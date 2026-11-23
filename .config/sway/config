@@ -5,7 +5,6 @@
 # AUDIO: pipewire, pipewire-pulse, wireplumber, libpulse
 # BRITNESS: brightnessctl
 
-# Read `man 5 sway` for a complete reference.
 set $mod Mod1
 set $left h
 set $down j
@@ -17,10 +16,9 @@ set $menu wmenu-run -f "Iosevka 20" -l 20
 
 # swaymsg -t get_outputs
 output HDMI-A-1 mode 1920x1080@100Hz bg ~/dotfiles/asset/walls/copyleft-linux.png fill
-font Iosevka 15
+font Iosevka 10
 
-# this swap caps lock with cntrl and shift escape with ~
-
+# swap capslock with ctrl
 input * {
     xkb_options "ctrl:swapcaps"
 }
@@ -108,29 +106,29 @@ bindsym --locked $mod+Shift+p exec pactl set-sink-mute \@DEFAULT_SINK@ toggle
 bindsym $mod+BackSpace exec grim -g "$(slurp)" ~/Pictures/$(date +'%s').png
 bindsym $mod+Shift+BackSpace exec grim -g "$(slurp)" - | swappy -f -
 
-# `man 5 sway-bar`
-bar {
-  position bottom
-  status_command i3status
-
-  colors {
-    # General bar colors
-    background #111011
-    statusline #f5475a
-    separator  #f41414
-
-    # Workspace states: <border> <background> <text>
-    focused_workspace  #ca9ee6 #ca9ee6 #11111b
-    active_workspace   #45475a #45475a #cdd6f4
-    inactive_workspace #1e1e2e #1e1e2e #a6adc8
-    urgent_workspace   #e78284 #e78284 #11111b
-  }
-}
-
 # Class                 border  backgr  text    indic.  child_border
-client.focused          #45475a #25272a #cdd6f4 #ea999c #45475a
+client.focused          #45475a #25272a #dadada #ea999c #45475a
+client.unfocused        #141414 #181818 #a8a8a8 #1e1e2e #141414
 client.focused_inactive #45475a #45475a #cdd6f4 #45475a #45475a
-client.unfocused        #141414 #141414 #a4a4c6 #1e1e2e #141414
 client.urgent           #e78284 #e78284 #11111b #e78284 #e78284
+
+bar {
+    position bottom
+    status_command i3status
+    separator_symbol "\\"
+
+    colors {
+        # General bar colors
+        background #101010
+        statusline #909090
+        separator  #ffffff
+
+        # Workspace states: <border> <background> <text>
+        focused_workspace  #ca9ee6 #c9c9c9 #11111b
+        active_workspace   #45475a #45475a #cdd6f4
+        inactive_workspace #1e1e2e #1e1e2e #a6adc8
+        urgent_workspace   #e78284 #e78284 #11111b
+    }
+}
 
 include @sysconfdir@/sway/config.d/*

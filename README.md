@@ -37,6 +37,8 @@ $ wl-clipboard
 **gnutils**
 
 ```txt
+git, vim/nvim/, c, gcc, make, gdb, gf(gdb frontend)
+tmux, sway, kitty, firefox
 $ ncdu
 $ strace
 $ htop
