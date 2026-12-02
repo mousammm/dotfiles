@@ -1,9 +1,6 @@
-# man i3status
-
 general {
         colors = true
         interval = 5
-        # separator = "" 
 }
 
 order += "ipv6"

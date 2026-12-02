@@ -15,7 +15,8 @@ set $browser firefox
 set $menu wmenu-run -f "Iosevka 15" -l 20
 
 # swaymsg -t get_outputs
-output HDMI-A-1 mode 1920x1080@100Hz bg ~/dotfiles/asset/walls/copyleft-linux.png fill
+# output HDMI-A-1 mode 1920x1080@100Hz bg ~/dotfiles/asset/walls/copyleft-linux.png fill
+output HDMI-A-1 mode 1920x1080@100Hz bg ~/dotfiles/asset/walls/a_black_bird_with_a_sword.jpg fill
 font Iosevka 12
 
 # swap capslock with ctrl
