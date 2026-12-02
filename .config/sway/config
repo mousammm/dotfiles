@@ -12,11 +12,11 @@ set $up k
 set $right l
 set $term kitty
 set $browser firefox
-set $menu wmenu-run -f "Iosevka 20" -l 20
+set $menu wmenu-run -f "Iosevka 15" -l 20
 
 # swaymsg -t get_outputs
 output HDMI-A-1 mode 1920x1080@100Hz bg ~/dotfiles/asset/walls/copyleft-linux.png fill
-font Iosevka 10
+font Iosevka 12
 
 # swap capslock with ctrl
 input * {
@@ -115,13 +115,12 @@ client.urgent           #e78284 #e78284 #11111b #e78284 #e78284
 bar {
     position bottom
     status_command i3status
-    separator_symbol "\\"
 
     colors {
         # General bar colors
         background #101010
-        statusline #909090
-        separator  #ffffff
+        # statusline #909090
+        # separator  #ff00ff
 
         # Workspace states: <border> <background> <text>
         focused_workspace  #ca9ee6 #c9c9c9 #11111b

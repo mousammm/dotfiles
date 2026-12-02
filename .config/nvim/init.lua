@@ -53,11 +53,26 @@ map('n', '<leader>th', ':split | terminal<CR>i')
 map('n', '<leader>tv', ':vsplit | terminal<CR>i')
 map('t', '<Esc>', '<C-\\><C-n>')
 
+----------
+--MACROS--
+----------
+vim.keymap.set("v", "<leader>a", function()
+  local sep = vim.fn.input("align: ")
+  if sep == "" then return end
+
+  local safe_sep = sep:gsub("'", "'\\''")
+  local cmd = string.format(":!column -t -s '%s' -o ' %s'", safe_sep, safe_sep)
+
+  vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes(cmd .. "<CR>", true, false, true), "n", false)
+end, { desc = "Align selection by character" })
+
 -- syntax for unknown file types
 vim.filetype.add({
   extension = {
     inc = "asm",
     ssa = "dosini",
+    vs = "glsl",
+    fs = "glsl",
   },
 })
 
