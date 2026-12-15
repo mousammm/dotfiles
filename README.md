@@ -17,7 +17,7 @@ $ ./scripts/setup.sh   # Symlink dotfiles (requires GNU Stow)
 ```txt
 $ git
 $ bash
-$ kitty builtin image viewer (.ppm support)
+$ kitty
 $ tmux
 $ vim / nvim
 $ firefox

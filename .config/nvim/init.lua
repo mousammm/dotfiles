@@ -53,6 +53,18 @@ map('n', '<leader>th', ':split | terminal<CR>i')
 map('n', '<leader>tv', ':vsplit | terminal<CR>i')
 map('t', '<Esc>', '<C-\\><C-n>')
 
+-- vim grep
+vim.o.grepprg = "grep -HRIn $* ."
+vim.o.grepformat = "%f:%l:%m"
+vim.keymap.set('n', "<leader>gg", ":silent grep ")
+vim.api.nvim_create_autocmd("QuickFixCmdPost", {
+  pattern = "grep",
+  command = "cwindow",
+})
+
+vim.keymap.set('n', "]q", ":cnext<CR>")
+vim.keymap.set('n', "[q", ":cprev<CR>")
+
 ----------
 --MACROS--
 ----------
@@ -73,6 +85,7 @@ vim.filetype.add({
     ssa = "dosini",
     vs = "glsl",
     fs = "glsl",
+    c3 = "odin",
   },
 })
 

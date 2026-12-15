@@ -18,5 +18,3 @@ export LESS="--incsearch"
 set -o vi
 set keyseq-timeout 0
 export PS1="\w \n "
-export PATH="$HOME/opt/i386-elf-7.5.0-Linux-x86_64/bin:$PATH"
-export PATH="$HOME/opt/fasm:$PATH"
