@@ -1,45 +1,16 @@
 ## dots (wayland)
 
-> [!NOTE]
-> Clone or place this repository in `$HOME/dotfiles` before running the setup scripts.
+This is currently maintained for wayland.
 
-### Installation
+- `NOTE` must be in `$HOME/dotfiles`.
+- CoolWallpapers: [dharmx/wallpaper](https://dharmx.is-a.dev/walls/)
 
-```console
-$ ./scripts/iFonts.sh  # Install required fonts
-$ ./scripts/setup.sh   # Symlink dotfiles (requires GNU Stow)
-```
+- $HOME/dotfiles/scripts/iFonts.sh : Install required fonts
+- $HOME/dotfiles/scripts/setup.sh  : Symlink dotfiles (requires GNU Stow)
 
----
-
-**absolute**
-
-```txt
-$ git
-$ bash
-$ kitty
-$ tmux
-$ vim / nvim
-$ firefox
-```
-
-**Wayland Stuff**
-
-```txt
-$ sway i3status swaybg
-$ pulseaudio, pipewire, pipewire-pulse, wireplumber, libpulse
-$ brightnessctl (!used)
-$ grim, slurp, swappy
-$ wf-recorder
-$ wl-clipboard
-```
-
-**gnutils**
-
-```txt
-git, vim/nvim/, c, gcc, make, gdb, gf(gdb frontend)
-tmux, sway, kitty, firefox
-$ ncdu
-$ strace
-$ htop
-```
+- base: `git` `bash` `kitty` `tmux` `vim/nvim` `firefox`
+- Wayland Stuff: 
+    * sway i3status swaybg
+    * grim, slurp, swappy
+    * wf-recorder
+    * wl-clipboard
