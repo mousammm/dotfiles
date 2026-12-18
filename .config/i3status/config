@@ -35,30 +35,30 @@ battery all {
 }
 
 volume master {
-        format = "V: %volume"
-        format_muted = "V: muted (%volume)"
+        format = "(Vol: %volume)"
+        format_muted = "{Vol: muted (%volume)}"
         device = "pulse"
 }
 
 cpu_usage {
-        format = "CPU: %usage"
+        format = "(CPU: %usage"
 }
 
 cpu_temperature 0 {
-        format = "T: %degrees°C"
+        format = ": %degrees°C)"
         path = "/sys/class/hwmon/hwmon2/temp1_input"
 }
 
 memory {
-        format = "RAM: %used/%available"
+        format = "(RAM: %used/%available)"
         threshold_degraded = "1G"
         format_degraded = "MEMORY < %available"
 }
 
 disk / {
-        format = "DISK : %avail/%total"
+        format = "(disk: %avail/%total)"
 }
 
 tztime local {
-        format = "%d-%b-%Y %I:%M%P"
+        format = "(%d-%b-%Y %I:%M%P)"
 }

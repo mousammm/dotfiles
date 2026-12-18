@@ -14,6 +14,7 @@ alias kkk='kitten icat --align left'
 
 export EDITOR=nvim
 export LESS="--incsearch"
+export LS_COLORS="$LS_COLORS:di=01;34:ex=04;33:" # underline in scripts files
 
 set -o vi
 set keyseq-timeout 0
